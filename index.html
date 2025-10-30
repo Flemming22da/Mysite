@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craft Tech IT ApS</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff5f5;
+      color: #b30000;
+      font-size: 20px;
+    }
+
+    header, section {
+      padding: 80px 10%;
+    }
+
+    h1, h2, h3 {
+      color: #b30000;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 52px;
+    }
+
+    h2 {
+      font-size: 36px;
+      border-bottom: 3px solid #b30000;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-bottom: 40px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #ffcccc;
+      padding: 100px 10%;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero img {
+      width: 40%;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(179, 0, 0, 0.4);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #b30000;
+      color: white;
+      padding: 15px 35px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff0000;
+    }
+
+    .services, .benefits, .process {
+      background-color: #ffe6e6;
+      border-radius: 15px;
+      padding: 50px;
+      margin-bottom: 60px;
+    }
+
+    .service-item, .benefit-item, .process-step {
+      margin-bottom: 30px;
+    }
+
+    .contact {
+      background-color: #b30000;
+      color: white;
+      text-align: center;
+      padding: 120px 10%;
+    }
+
+    .contact h2 {
+      color: white;
+      border: none;
+    }
+
+    form {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    input, textarea {
+      width: 60%;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+    }
+
+    button {
+      background-color: white;
+      color: #b30000;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    button:hover {
+      background-color: #ffcccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Craft Tech IT ApS</h1>
+      <p>Vi skaber skræddersyede IT-løsninger, der sikrer stabil drift, optimerede processer og effektiv forvaltning af dine IT-faciliteter. 
+      Med vores ekspertise hjælper vi virksomheder med at udnytte teknologien som et strategisk redskab til vækst og effektivitet.</p>
+      <a href="#kontakt" class="btn">Kontakt os</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=900&q=80" alt="IT consulting">
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="om-os">
+    <h2>Hvem er vi?</h2>
+    <p>
+      Hos Craft Tech IT ApS er vi passionerede omkring at skabe værdi gennem teknologi. 
+      Vi arbejder tæt sammen med vores kunder for at udvikle løsninger, der matcher deres specifikke behov. 
+      Vores team har solid erfaring inden for IT-konsulentydelser, systemadministration og teknisk rådgivning. 
+      Vi tror på gennemsigtighed, kvalitet og pålidelige resultater. 
+      Uanset virksomhedens størrelse leverer vi IT-strategier, der gør hverdagen lettere og mere effektiv. 
+      Vores mission er at være din betroede partner i en digital verden, hvor alt skal spille sammen.
+    </p>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <h2>Vores Løsninger</h2>
+    <div class="services">
+      <div class="service-item">
+        <h3>IT-konsulentbistand</h3>
+        <p>Vi tilbyder professionel rådgivning omkring IT-infrastruktur, netværk og systemarkitektur. 
+        Vores eksperter hjælper dig med at tage de rigtige beslutninger, der understøtter både drift og forretning.</p>
+      </div>
+      <div class="service-item">
+        <h3>Forvaltning af IT-faciliteter</h3>
+        <p>Vi sørger for, at dine IT-systemer fungerer stabilt og sikkert. 
+        Med løbende vedligeholdelse og overvågning sikrer vi, at du kan fokusere på dine kerneopgaver.</p>
+      </div>
+      <div class="service-item">
+        <h3>Cloud & Infrastruktur</h3>
+        <p>Vi hjælper med at designe, implementere og optimere cloud-løsninger, der matcher din virksomheds behov. 
+        Vores mål er at skabe fleksible og skalerbare IT-miljøer med høj oppetid.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS SECTION -->
+  <section id="fordele">
+    <h2>Hvorfor vælge os?</h2>
+    <div class="benefits">
+      <div class="benefit-item">
+        <h3>Erfaring og ekspertise</h3>
+        <p>Med mange års erfaring inden for IT-rådgivning ved vi, hvordan man skaber solide og driftssikre løsninger.</p>
+      </div>
+      <div class="benefit-item">
+        <h3>Skræddersyede løsninger</h3>
+        <p>Vi tilpasser hver løsning til din virksomheds unikke behov, så du får præcis det, der giver værdi.</p>
+      </div>
+      <div class="benefit-item">
+        <h3>Stabilitet og tillid</h3>
+        <p>Vi bygger langvarige samarbejder baseret på kvalitet, ansvar og tillid — hver gang.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section id="proces">
+    <h2>Sådan arbejder vi</h2>
+    <div class="process">
+      <div class="process-step">
+        <h3>1. Analyse og behovsafklaring</h3>
+        <p>Vi starter med at forstå din virksomheds IT-miljø, udfordringer og mål for at definere den rigtige strategi.</p>
+      </div>
+      <div class="process-step">
+        <h3>2. Design og implementering</h3>
+        <p>Vi udvikler og implementerer løsninger, der passer præcist til din forretning og dine tekniske krav.</p>
+      </div>
+      <div class="process-step">
+        <h3>3. Drift og løbende optimering</h3>
+        <p>Efter implementeringen sikrer vi, at alt fungerer gnidningsfrit, og vi justerer løbende for at optimere resultaterne.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="kontakt" class="contact">
+    <h2>Kontakt os</h2>
+    <p>Vil du høre mere om, hvordan vi kan hjælpe din virksomhed med IT-udvikling og drift?  
+    Skriv til os — vi vender hurtigt tilbage med en løsning, der passer til dine behov.  
+    Sammen kan vi skabe et stærkere, smartere og mere sikkert IT-fundament.</p>
+
+    <p><strong>Email:</strong> <a href="mailto:info@crafttechit.org" style="color:white;">info@crafttechit.org</a></p>
+    <p><strong>Adresse:</strong> Dover Markvej 2, 6630 Rødding</p>
+
+    <form>
+      <input type="text" placeholder="Dit navn" required>
+      <input type="email" placeholder="Din e-mail" required>
+      <textarea rows="5" placeholder="Din besked..." required></textarea>
+      <button type="submit">Send besked</button>
+    </form>
+  </section>
+
+</body>
+</html>
